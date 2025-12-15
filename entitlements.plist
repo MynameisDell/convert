@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Universal Entitlements for All Jailbreak Types -->
+    <!-- Works on: Rootfull, Rootless (Dopamine), Roothide -->
+    
+    <!-- Platform Application -->
+    <key>platform-application</key>
+    <true/>
+    
+    <!-- Container Settings (Compatible with all types) -->
+    <key>com.apple.private.security.container-required</key>
+    <false/>
+    <key>com.apple.private.security.no-container</key>
+    <true/>
+    
+    <!-- Sandbox Settings (Permissive for compatibility) -->
+    <key>com.apple.private.security.no-sandbox</key>
+    <true/>
+    
+    <!-- Storage Access -->
+    <key>com.apple.private.security.storage.AppBundles</key>
+    <true/>
+    <key>com.apple.private.security.storage.AppDataContainers</key>
+    <true/>
+    
+    <!-- Filesystem Access (For rootless compatibility) -->
+    <key>com.apple.security.exception.files.absolute-path.read-write</key>
+    <array>
+        <string>/</string>
+    </array>
+    
+    <!-- Root Process Spawning (For rootfull compatibility) -->
+    <key>com.apple.private.spawn-subsystem-root</key>
+    <true/>
+    
+    <!-- Library Validation -->
+    <key>com.apple.private.skip-library-validation</key>
+    <true/>
+    
+    <!-- Debugging -->
+    <key>get-task-allow</key>
+    <true/>
+</dict>
+</plist>

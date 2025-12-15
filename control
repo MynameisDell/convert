@@ -1,0 +1,10 @@
+Package: com.dell.convert
+Name: Rootless Deb Converter
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Convert traditional .deb packages to rootless format for modern iOS jailbreaks (Dopamine, Palera1n). Automatically patches Mach-O binaries, plist files, and maintainer scripts to work in rootless environments.
+Maintainer: Dell
+Author: Dell
+Section: System
+Tag: role::hacker
+Depends: dpkg, odcctools, ldid

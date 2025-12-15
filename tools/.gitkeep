@@ -1,0 +1,5 @@
+# This file keeps the tools/ directory in git
+# Place your bundled tools here:
+# - otool
+# - install_name_tool
+# - ldid (optional)
